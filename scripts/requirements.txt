@@ -1,0 +1,3 @@
+# runtime pins for steal-a-brainrot-guide (vt98-18b4d8)
+rich
+# m9pd-37a0
