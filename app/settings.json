@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "StealABrainrotGuide": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "rev": "6qv9-e5f4"
+}
