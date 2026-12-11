@@ -1,0 +1,9 @@
+name: sh-vt9818b4d8
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# uawb-23b9
