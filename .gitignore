@@ -1,0 +1,8 @@
+# vt98-18b4d8
+.venv/
+__pycache__/
+.DS_Store
+*.log
+*.gem
+*.pyc
+# 2mkd-02b0
